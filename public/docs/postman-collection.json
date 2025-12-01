@@ -1,0 +1,44 @@
+{
+	"info": {
+		"name": "NovaAuth API",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+	},
+	"item": [
+		{
+			"name": "Auth",
+			"item": [
+				{
+					"name": "Login",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"email\": \"admin@novaauth.com\",\n    \"password\": \"password123\"\n}"
+						},
+						"url": {
+							"raw": "https://api.novaauth.com/v1/auth/login",
+							"protocol": "https",
+							"host": [
+								"api",
+								"novaauth",
+								"com"
+							],
+							"path": [
+								"v1",
+								"auth",
+								"login"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		}
+	]
+}

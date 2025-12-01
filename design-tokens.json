@@ -1,0 +1,33 @@
+{
+  "colors": {
+    "background": "#0B0F14",
+    "background-2": "#0F1419",
+    "card": "#0A0D11",
+    "text-primary": "#E4E6EB",
+    "text-muted": "#A8ACB3",
+    "accent-1": "#4AB8FF",
+    "accent-2": "#38E0FF",
+    "glass-1": "rgba(74,184,255,0.06)",
+    "glass-2": "rgba(56,224,255,0.03)",
+    "glow-strong": "rgba(74,184,255,0.16)",
+    "glow-soft": "rgba(56,224,255,0.10)"
+  },
+  "typography": {
+    "font-family": "Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial",
+    "h1": "48px",
+    "h2": "32px",
+    "h3": "22px",
+    "body": "16px",
+    "small": "13px"
+  },
+  "spacing": {
+    "base": "8px",
+    "gutter": "24px",
+    "container-max": "1200px"
+  },
+  "radii": {
+    "card": "18px",
+    "button": "10px",
+    "small": "8px"
+  }
+}

@@ -1,0 +1,13 @@
+# NovaAuth - Robots.txt
+# https://novaauth.com/robots.txt
+
+# Allow all crawlers
+User-agent: *
+Allow: /
+
+# Block specific paths (if any private areas exist)
+# Disallow: /admin
+# Disallow: /dashboard
+
+# Sitemap location (update when sitemap is generated)
+Sitemap: https://novaauth.com/sitemap.xml
