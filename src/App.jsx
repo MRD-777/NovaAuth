@@ -2,6 +2,8 @@ import React, { lazy, Suspense } from 'react';
 import { Routes, Route } from 'react-router-dom';
 import ScrollToTop from './components/home/ScrollToTop';
 import Home from './pages/Home';
+import { Analytics } from "@vercel/analytics/react";
+import { SpeedInsights } from "@vercel/speed-insights/react";
 
 // Lazy load Pages
 const FeaturesPage = lazy(() => import('./pages/FeaturesPage'));
@@ -34,6 +36,8 @@ const App = () => {
           <Route path="*" element={<NotFoundPage />} />
         </Routes>
       </Suspense>
+      <Analytics />
+      <SpeedInsights />
     </>
   );
 };
